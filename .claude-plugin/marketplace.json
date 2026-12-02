@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "skill-scanner",
-      "source": "./",
+      "source": "./plugins/skill-scanner",
       "description": "Scan agent skills and plugins for security risks with Cisco AI Defense skill-scanner"
     },
     {
