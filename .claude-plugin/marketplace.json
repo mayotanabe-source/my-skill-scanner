@@ -1,0 +1,11 @@
+{
+  "name": "mayo-plugins",
+  "owner": { "name": "mayotanabe-source" },
+  "plugins": [
+    {
+      "name": "skill-scanner",
+      "source": "./",
+      "description": "Scan agent skills and plugins for security risks with Cisco AI Defense skill-scanner"
+    }
+  ]
+}

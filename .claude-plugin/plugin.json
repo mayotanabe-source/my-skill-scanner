@@ -1,0 +1,5 @@
+{
+  "name": "skill-scanner",
+  "version": "0.1.0",
+  "description": "Scan agent skills and plugins for security risks with Cisco AI Defense skill-scanner"
+}
