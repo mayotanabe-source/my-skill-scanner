@@ -1,11 +1,18 @@
 {
   "name": "mayo-plugins",
-  "owner": { "name": "mayotanabe-source" },
+  "owner": {
+    "name": "mayotanabe-source"
+  },
   "plugins": [
     {
       "name": "skill-scanner",
       "source": "./",
       "description": "Scan agent skills and plugins for security risks with Cisco AI Defense skill-scanner"
+    },
+    {
+      "name": "freellmapi-helper",
+      "source": "./plugins/freellmapi-helper",
+      "description": "Help install, configure, use and troubleshoot FreeLLMAPI"
     }
   ]
 }
